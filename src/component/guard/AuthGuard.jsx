@@ -1,9 +1,9 @@
 import { useEffect } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Navigate } from "react-router-dom";
 
 const AuthGuard = (props) => {
 
-    const navigate = useNavigate();
+    // const navigate = useNavigate();
     //hard coded 
     // TODO need to check with read DB from back end
     const isLoggedin = true;
@@ -12,7 +12,8 @@ const AuthGuard = (props) => {
         return <>{props.children}</>
     }
     else{
-        useEffect(() => {navigate("/login?message=Please login first",{replace:true});},[])
+        // useEffect(() => {navigate("/login?message=Please login first",{replace:true});},[])
+        return <Navigate to="/login?message=Please login first" replace={true}></Navigate>
     }
 
     return <></>

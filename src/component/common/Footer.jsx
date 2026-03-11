@@ -1,5 +1,9 @@
-function Footer(){
-    return <h4> &copy; 2026 MSSU</h4>
+function Footer() {
+    return (
+        <footer className="footer">
+            <p>&copy; 2026 MSSU</p>
+        </footer>
+    );
 }
 
 export default Footer
